@@ -1,0 +1,2 @@
+Run download_dataset.ps1 from PowerShell to download diabetes.csv into this folder.
+Dataset URL: https://raw.githubusercontent.com/npradaschnor/Pima-Indians-Diabetes-Dataset/master/diabetes.csv
